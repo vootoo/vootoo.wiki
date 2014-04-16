@@ -3,7 +3,7 @@ Collector 过滤：支持从 lucene 的 collector 过虑结果。
 solr 中使用：
 solrconfig.xml 中加入
 
-`<queryParser name="cf" class="org.ploy.search.CollectorFilterQParserPlugin"/>`
+`<queryParser name="cf" class="org.vootoo.search.CollectorFilterQParserPlugin"/>`
 
 如 schema 中有  my_int 的 int 字段。
 solr 查询语法：
