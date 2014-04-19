@@ -1,3 +1,3 @@
-Welcome to the poly wiki!
+Welcome to the vootoo wiki!
 
 [CollectorFilter](/chenlb/poly/wiki/CollectorFilter)
