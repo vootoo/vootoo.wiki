@@ -23,7 +23,7 @@ solr 查询语法：
   * fq={!cf name=bit}bit_field:(0b01100)
   * fq={!cf name=bit}bit_field:(0xa)
   * fq={!cf name=bit}bit_field:(3)
-* cbit - 支持 bit 位过虑, 索引里必需全部同时包含查询的bit：indexValue & queryValue == queryValue
+* cbit - 索引里必需全部同时包含查询的bit：indexValue & queryValue == queryValue
   * fq={!cf name=cbit}bit_field:(0b01100)
 
-bit/cbit 支持2、16进制输入。
+0.2.0 加入 bit/cbit， 输入参数支持2、16进制。
