@@ -43,6 +43,8 @@ ext
 └── slf4j-api-1.7.7.jar
 ```
 
+在 solr.home 目录的 lib 下加入 vootoo-logging-logback-0.3.0.jar
+
 还要在 server/resources 上加入 logback.xml 如：
 
 ```xml
