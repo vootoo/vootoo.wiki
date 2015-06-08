@@ -2,7 +2,7 @@ solr.xml 增加如下配置
 
 ```xml
 <solr>
-  <-- ... -->
+  <!-- ... -->
   <logging>
     <str name="class">org.vootoo.logging.logback.LogbackWatcher</str>
     <bool name="enabled">true</bool>
@@ -12,7 +12,7 @@ solr.xml 增加如下配置
       <str name="threshold">WARN</str>
     </watcher>
   </logging>
-  <-- ... -->
+  <!-- ... -->
 </solr>
 ```
 
