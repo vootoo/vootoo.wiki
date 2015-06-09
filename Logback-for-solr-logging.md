@@ -69,8 +69,8 @@ ext
         </encoder>
       </appender>
 
-    <logger level="WARN" name="org.apache.hadoop" additivity="false" />
-    <logger level="WARN" name="org.apache.zookeeper" additivity="false" />
+    <logger level="WARN" name="org.apache.hadoop" />
+    <logger level="WARN" name="org.apache.zookeeper" />
 
     <root level="INFO">
         <appender-ref ref="SOLR" />
