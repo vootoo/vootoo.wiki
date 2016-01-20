@@ -19,11 +19,11 @@ solr 查询语法：
   * fq={!cf name=range}my_int:(3 TO 4]
   * fq={!cf name=range not=true}my_int:[2 TO 3]
   * fq={!cf name=range}add(my_int,1):(3 TO 4]
-* bit - 支持 bit 位过虑, 含有一个任一bit：indexValue & queryValue != 0
+* bit - 支持 bit 位过虑, 含有一个任一bit：```indexValue & queryValue != 0```
   * fq={!cf name=bit}bit_field:(0b01100)
   * fq={!cf name=bit}bit_field:(0xa)
   * fq={!cf name=bit}bit_field:(3)
-* cbit - 索引里必需全部同时包含查询的bit：indexValue & queryValue == queryValue
+* cbit - 索引里必需全部同时包含查询的bit：```indexValue & queryValue == queryValue```
   * fq={!cf name=cbit}bit_field:(0b01100)
 
-0.2.0 加入 bit/cbit， 输入参数支持2、16进制。
+0.2.0 加入 bit/cbit， 输入参数支持2、10、16进制。
