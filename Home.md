@@ -1,3 +1,1 @@
-Welcome to the vootoo wiki!
-
-[CollectorFilter](/chenlb/poly/wiki/CollectorFilter)
+[Vootoo 用户手册](https://chenlb.gitbooks.io/vootoo-user-guide/content/index.html)
